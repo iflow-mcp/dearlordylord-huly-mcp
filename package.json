@@ -1,5 +1,5 @@
 {
-  "name": "@firfi/huly-mcp",
+  "name": "@iflow-mcp/dearlordylord-huly-mcp",
   "version": "0.1.60",
   "description": "MCP server for Huly integration",
   "mcpName": "io.github.dearlordylord/huly-mcp",
@@ -38,8 +38,7 @@
     "update-readme": "tsx scripts/update-readme-tools.ts"
   },
   "bin": {
-    "huly-mcp": "./dist/index.cjs",
-    "@firfi/huly-mcp": "./dist/index.cjs"
+    "iflow-mcp_dearlordylord-huly-mcp": "./dist/index.cjs"
   },
   "keywords": [
     "mcp",

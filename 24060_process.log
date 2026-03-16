@@ -1,0 +1,3 @@
+2026-03-16 10:52:01 [INFO] 开始阅读代码和分析项目
+2026-03-16 10:52:09 [INFO] 项目分析完成：Node.js MCP服务端项目，支持stdio和HTTP协议
+2026-03-16 10:55:09 [INFO] 本地测试成功：工具数量173个，使用的环境变量：HULY_URL=https://huly.app, HULY_EMAIL=test@example.com, HULY_PASSWORD=testpassword, HULY_WORKSPACE=testworkspace, LAZY_ENVS=true
